@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env*
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.autoexp-run.json
+.study/
+results/
